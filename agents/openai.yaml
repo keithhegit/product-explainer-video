@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Explainer Video"
+  short_description: "Silent explainer video: code on the left, product footage on the right"
+  default_prompt: "Use $product-explainer-video to turn my project's real fields and footage into a short silent explainer video with the steps on the left and the product's own frames on the right."

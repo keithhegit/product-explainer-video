@@ -1,0 +1,19 @@
+# 影片工程产物（技能仓库只放技能本身）
+node_modules/
+frames/
+Delivery/
+preview/
+proof/
+*.mp4
+*.glb
+paths.json
+fontcheck.json
+validation*.json
+validation-*.jpg
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
